@@ -1,0 +1,83 @@
+[
+ {
+  "id": "sample_it_paper",
+  "title": "Sample IT Paper (Demo)",
+  "stream": "Both",
+  "subject": "Information Technology (IT)",
+  "duration_min": 30,
+  "published": false,
+  "sample": true,
+  "instructions": "Sample paper for trying the system. All questions are compulsory. No negative marking.",
+  "questions": [
+   {
+    "section": "Q.1 MCQ",
+    "type": "mcq",
+    "text": "Which of the following is an input device?",
+    "options": [
+     "Monitor",
+     "Keyboard",
+     "Printer",
+     "Speaker"
+    ],
+    "correct": 1,
+    "marks": 1
+   },
+   {
+    "section": "Q.1 MCQ",
+    "type": "mcq",
+    "text": "HTML is used for:",
+    "options": [
+     "Creating web pages",
+     "Editing photos",
+     "Playing games",
+     "Antivirus"
+    ],
+    "correct": 0,
+    "marks": 1
+   },
+   {
+    "section": "Q.1 MCQ",
+    "type": "mcq",
+    "text": "Which tag is used for a hyperlink in HTML?",
+    "options": [
+     "<link>",
+     "<a>",
+     "<href>",
+     "<url>"
+    ],
+    "correct": 1,
+    "marks": 1
+   },
+   {
+    "section": "Q.2 Fill in the blanks",
+    "type": "fill",
+    "text": "The ______ tag is used to display text as a paragraph.",
+    "options": [],
+    "correct": 0,
+    "answer_text": "<p>|p",
+    "model_answer": "<p>",
+    "marks": 1
+   },
+   {
+    "section": "Q.3 Answer briefly",
+    "type": "brief",
+    "text": "Write any two advantages of e-commerce.",
+    "options": [],
+    "correct": 0,
+    "answer_text": "24x7|global|low cost|convenience",
+    "model_answer": "Available 24x7 and reaches customers globally at low cost.",
+    "marks": 2
+   },
+   {
+    "section": "Q.4 Program",
+    "type": "program",
+    "text": "Write HTML code to display a heading 'Hello' and a paragraph below it. Live output preview is available.",
+    "options": [],
+    "correct": 0,
+    "answer_text": "h1|p",
+    "model_answer": "<h1>Hello</h1><p>Welcome</p>",
+    "marks": 5
+   }
+  ]
+ }
+]
